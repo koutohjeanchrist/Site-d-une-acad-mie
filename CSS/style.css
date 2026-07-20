@@ -1,0 +1,392 @@
+html body {
+    margin: 0;
+    padding: 0;
+    font-family: manrope-regular;
+    font-size: 14px;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: #FFF;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.menu-bar {
+    display: flex;
+    display: -webkit-flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1180px;
+    margin: auto;
+    padding: 10px 0;
+    position: relative;
+
+    ul {
+        display: flex;
+        display: -webkit-flex;
+        margin: 0;
+        list-style-type: none;
+        gap: 20px;
+
+        li {
+
+            a {
+                display: flex;
+                display: -webkit-flex;
+                gap: 10px;
+                align-items: center;
+                font-family: manrope-bold;
+                transition-duration: 0.1s;
+                padding-left: 5px;
+                padding-right: 5px;
+            }
+        }
+    }
+
+    ul:nth-child(2) {
+        background-color: #ebeef6;
+        padding: 0 20px;
+        border-radius: 50px;
+        box-sizing: border-box;
+        height: 40px;
+        align-items: center;
+
+        li {
+            a:hover {
+                border-bottom: 1px solid #870be5;
+                padding-bottom: 8px;
+                transition-duration: 0.2s;
+            }
+        }
+    }
+
+    ul:last-child {
+        a {
+            background-color: #870be5;
+            color: #FFF;
+            padding: 6px 14px;
+            border-radius: 50px;
+            border: 2px solid #870be5 !important;
+        }
+
+        a:hover {
+            padding: 8px 14px;
+            background-color: #FFF;
+            color: #870be5;
+        }
+    }
+}
+
+.full-banner {
+    background-image: url(../images/full-banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: calc(100vh - 50px);
+
+    .mask {
+        background: linear-gradient(transparent, rgba(135, 11, 229, 0.8));
+        height: 100%;
+        color: #FFF;
+        display: grid;
+        display: -ms-grid;
+        display: -moz-grid;
+        grid-template-columns: 1fr 400px;
+        padding-left: 10%;
+        gap: 50px;
+        align-items: center;
+
+        h1 {
+            margin: 0;
+            padding: 0;
+            font-size: 8vw;
+            font-family: manrope-light;
+            line-height: 7.5vw;
+        }
+
+        .timeline-coover {
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            margin-right: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            height: fit-content;
+
+            >div {
+                >div {
+                    display: grid;
+                    display: -ms-grid;
+                    display: -moz-grid;
+                    grid-template-columns: 50px 1fr;
+                    gap: 20px;
+
+                    .number {
+                        width: 50px;
+                        height: 50px;
+                        background-color: #f02d2d;
+                        display: flex;
+                        display: -webkit-flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 50%;
+                        font-family: manrope-bold;
+                        font-size: 18px;
+                    }
+
+                    .title {
+                        font-family: manrope-bold;
+                        font-size: 16px;
+                    }
+
+                    .line {
+                        border: 1px dashed #FFF;
+                        height: 100%;
+                        width: 0;
+                        margin: auto;
+                    }
+
+                    p {
+                        font-size: 13px;
+                    }
+                }
+            }
+
+            >div:nth-child(2) {
+                >div:first-child {
+                    .number {
+                        background-color: rgb(47, 115, 243);
+                    }
+                }
+            }
+
+            >div:nth-child(3) {
+                >div:first-child {
+                    .number {
+                        background-color: rgb(38, 144, 38);
+                    }
+                }
+            }
+
+
+            .candidate-btn {
+                background-color: #FFF;
+                padding: 8px 18px;
+                border-radius: 50px;
+                font-family: manrope-bold;
+            }
+        }
+    }
+}
+
+.tranings-cover {
+    height: 100vh;
+    display: grid;
+    display: -ms-grid;
+    display: -moz-grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    margin: 1px;
+
+    >div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 50px;
+        color: #FFF;
+        box-sizing: border-box;
+
+        .number {
+            font-size: 10vw;
+            margin: 0;
+            padding: 0;
+        }
+
+        h3,
+        h4 {
+            margin: 0;
+            padding: 0;
+        }
+
+        h3 {
+            font-size: 2.25vw;
+        }
+
+        h4 {
+            font-size: 1.25vw;
+        }
+    }
+
+    >div:first-child {
+        background-color: rgb(228, 74, 74);
+    }
+
+    >div:nth-child(2) {
+        background-color: rgb(17, 89, 233);
+    }
+
+    >div:nth-child(3) {
+        background-color: rgb(56, 137, 53);
+    }
+
+    >div:last-child {
+        background-color: rgb(139, 15, 184);
+    }
+}
+
+.container {
+    max-width: 980px;
+    margin: auto;
+
+    h3 {
+        text-align: center;
+        font-size: 4vw;
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        color: rgb(139, 15, 184);
+        font-size: 20px;
+    }
+
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+
+.text-center {
+    text-align: center;
+}
+
+.input-cover {
+
+    input,
+    select {
+        width: 100%;
+        margin-top: 10px;
+        box-sizing: border-box;
+        padding: 14px 20px;
+        outline: none;
+        border-radius: 12px;
+        border: 1px solid #CCC;
+        font-size: 16px;
+    }
+
+    input:hover,
+    select:hover {
+        outline: 2px solid #870be5;
+        outline-offset: 2px;
+    }
+}
+
+#candidate {
+    form {
+        >div.grid {
+            display: grid;
+            display: -ms-grid;
+            display: -moz-grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .flex {
+            display: flex;
+            display: -webkit-flex;
+
+            >div {
+                display: flex;
+                align-items: center;
+            }
+        }
+
+        button {
+            background-color: #870be5;
+            color: #FFF;
+            width: 100%;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-family: manrope-bold;
+            border-radius: 14px;
+            font-size: 16px;
+            border: none;
+        }
+
+        button:hover {
+            outline: 2px solid #870be5;
+            outline-offset: 2px;
+            background-color: #932ae3;
+        }
+    }
+}
+
+.anouces {
+    display: grid;
+    display: -ms-grid;
+    display: -moz-grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+
+    img {
+        border-radius: 24px;
+    }
+
+    a {
+        font-size: 18px;
+        font-family: manrope-bold;
+    }
+}
+
+.divider {
+    border-top: 2px solid #870be5;
+}
+
+.about {
+    display: grid;
+    display: -ms-grid;
+    display: -moz-grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+
+    h2 {
+        margin: 0;
+    }
+
+    img {
+        border-radius: 24px;
+        position: sticky;
+        top: 50px;
+        height: 600px;
+        object-fit: cover;
+    }
+
+    p,
+    h2 {
+        text-align: justify;
+    }
+}
+
+@font-face {
+    font-family: manrope-light;
+    src: url(../fonts/Manrope/static/Manrope-ExtraLight.ttf);
+}
+
+@font-face {
+    font-family: manrope-regular;
+    src: url(../fonts/Manrope/static/Manrope-Regular.ttf)
+}
+
+@font-face {
+    font-family: manrope-medium;
+    src: url(../fonts/Manrope/static/Manrope-Medium.ttf);
+}
+
+@font-face {
+    font-family: manrope-bold;
+    src: url(../fonts/Manrope/static/Manrope-Bold.ttf);
+}
